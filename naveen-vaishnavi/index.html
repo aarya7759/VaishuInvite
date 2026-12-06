@@ -1,0 +1,312 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Naveen & Vaishnavi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Martel:wght@400;700&family=Rozha+One&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a warm, traditional wedding invitation written for guests
+   IDEA a lagna patrika hung with a marigold toran, as at the bride's family home
+   PICTURE a gold-framed palace arch holding the names, under a draped marigold toran with hanging strings and bells
+   COLOUR kumkum maroon ground, ivory card, marigold and gold, a touch of mango-leaf green
+   TYPE Rozha One (Indian display face) + Martel
+   LAYOUT laptop: toran across the top, arch centred with strings at both sides, countdown below; phone: toran, arch full width, countdown */
+:root{color-scheme:light;--maroon:#5a0b16;--maroon-2:#74121f;--ink:#3e0710;--ivory:#fff6e2;--paper:#fbedd0;--gold:#e2b34a;--gold-2:#b8862b;--marigold:#f29a0b;--saffron:#9c4600;--soft:#f3dcc0}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.6 Martel,Georgia,serif;overflow-x:clip}
+h1,h2,h3{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.05;letter-spacing:-.01em;margin:0}
+.lead,.parents,.bless strong,h2{text-wrap:balance}
+a{color:inherit}
+.gut{padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.draft{background:var(--paper);font-size:13px;line-height:1.45;padding-block:calc(env(safe-area-inset-top,0px) + 7px) 7px}
+.nav{background:var(--maroon);color:var(--ivory);display:flex;align-items:center;justify-content:space-between;gap:12px 20px;flex-wrap:wrap;padding-block:12px;position:relative;z-index:3;border-bottom:1px solid #7d2230}
+.mono{font:400 22px/1 "Rozha One",Georgia,serif;color:var(--gold);text-decoration:none}
+.nav ul{display:flex;gap:clamp(16px,3vw,34px);list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav ul a{text-decoration:none;font-size:15px}
+.nav ul a:hover,.nav ul a:focus-visible{color:var(--gold)}
+.hero{position:relative;background:radial-gradient(ellipse at 50% 48%,#84192b 0,var(--maroon) 64%);color:var(--ivory);padding-top:clamp(60px,6.4vw,80px);padding-bottom:44px;overflow:hidden}
+#toran{position:absolute;left:0;top:0;width:100%;height:clamp(92px,10vw,124px);z-index:2;pointer-events:none}
+.strings{position:absolute;top:0;width:130px;height:100%;pointer-events:none;z-index:1}
+.strings.l{left:max(1.5vw,6px)}
+.strings.r{right:max(1.5vw,6px)}
+.sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 5s ease-in-out infinite alternate}
+@keyframes sway{from{transform:rotate(-1.8deg)}to{transform:rotate(1.8deg)}}
+.arch{position:relative;z-index:1;margin:0 auto;width:min(500px,100%,max(320px,calc((100svh - 250px)/1.4)));aspect-ratio:600/840;container-type:inline-size}
+.arch svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.inv{position:absolute;left:0;right:0;top:26.6%;margin:0;text-align:center;color:var(--saffron);font:400 max(13px,3.6cqw)/1.2 "Rozha One",Georgia,serif}
+.card{position:absolute;left:13%;right:13%;top:33%;bottom:6%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:max(8px,2.2cqw);color:var(--ink)}
+.lead{margin:0;max-width:84%;font-size:max(13px,3.5cqw);line-height:1.45}
+.names{display:flex;flex-direction:column;align-items:center;font-size:12cqw;color:var(--maroon-2)}
+.weds{font:400 max(14px,4.2cqw)/1.3 Martel,Georgia,serif;color:var(--saffron);margin-block:.8cqw}
+.parents{margin:0;font-size:max(13px,3.6cqw);line-height:1.4}
+.when{margin:0;font:400 max(15px,4.6cqw)/1.25 "Rozha One",Georgia,serif;color:var(--maroon-2);border-top:1px solid var(--gold);padding-top:max(8px,2cqw)}
+.until{position:relative;z-index:1;text-align:center;margin:30px 0 6px;color:var(--soft);font-size:15px}
+.count{position:relative;z-index:1;display:flex;justify-content:center;gap:clamp(24px,6vw,64px);text-align:center}
+.count b{display:block;font:400 clamp(36px,5vw,54px)/1 "Rozha One",Georgia,serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.count span{font-size:14px;color:var(--soft)}
+.scallop{height:16px;background:radial-gradient(circle at 12px 0,var(--maroon) 11px,transparent 11.5px) 0 0/24px 16px repeat-x,var(--ivory)}
+.cele{padding-block:clamp(36px,6vw,76px)}
+.wrap{max-width:1100px;margin:0 auto}
+.cele-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 40px;align-items:end;margin-bottom:28px}
+.cele h2,.rsvp h2{font-size:clamp(36px,5vw,52px);color:var(--maroon-2)}
+.cele-head p{margin:0;max-width:52ch}
+.day{display:grid;grid-template-columns:170px minmax(0,1fr);gap:20px 28px;border-top:1px solid var(--gold);padding-block:28px}
+.dnum{font:400 66px/1 "Rozha One",Georgia,serif;color:var(--saffron)}
+.dmeta{font-size:15px;margin-top:6px}
+.ev{display:grid;grid-template-columns:minmax(6.2em,max-content) 56px minmax(0,1fr);gap:6px 22px;align-items:start}
+.ev+.ev{border-top:1px dashed #e3c27f;margin-top:20px;padding-top:20px}
+.time{font:400 24px/1.25 "Rozha One",Georgia,serif;white-space:nowrap;color:var(--maroon-2)}
+.icon svg{width:56px;height:56px;display:block}
+.ev h3{font-size:28px;color:var(--maroon-2)}
+.ev p{margin:6px 0 0;max-width:60ch}
+.meta{font-size:15px}
+.map{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--saffron)}
+.rsvp{background:var(--marigold);color:#3b0710;padding-block:clamp(40px,6vw,72px)}
+.rsvp h2{color:var(--maroon)}
+.rsvp-in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px 56px;align-items:center}
+.rsvp p{margin:10px 0 0;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:9px 20px;border-radius:999px;background:var(--maroon);color:var(--ivory);text-decoration:none;font-weight:700;font-size:15px;border:2px solid var(--maroon)}
+.btn:hover,.btn:focus-visible{background:var(--maroon-2)}
+.btn.alt{background:transparent;color:var(--maroon)}
+.btn.alt:hover,.btn.alt:focus-visible{background:#f6b444}
+.bless{border-left:2px solid var(--maroon);padding-left:22px}
+.bless p{margin:0}
+.bless strong{display:block;font:400 clamp(24px,3vw,30px)/1.15 "Rozha One",Georgia,serif;color:var(--maroon);margin:6px 0}
+footer{background:var(--maroon);color:var(--soft);font-size:14px;padding-block:26px calc(26px + env(safe-area-inset-bottom,0px))}
+.foot{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;align-items:baseline}
+.foot b{font:400 22px/1.2 "Rozha One",Georgia,serif;color:var(--gold)}
+@media (max-width:820px){.strings{display:none}}
+@media (max-width:760px){.cele-head,.rsvp-in{grid-template-columns:1fr}}
+@media (max-width:640px){
+.day{grid-template-columns:1fr;gap:14px;padding-block:22px}
+.dhead{display:flex;align-items:baseline;gap:12px}
+.dnum{font-size:48px}
+.dmeta{margin:0}
+.ev{grid-template-columns:44px minmax(0,1fr);gap:2px 14px}
+.ev .icon{grid-column:1;grid-row:1/span 2}
+.icon svg{width:44px;height:44px}
+.ev .time{grid-column:2;grid-row:1;font-size:19px}
+.ev .txt{grid-column:2;grid-row:2}
+.ev h3{font-size:24px}
+}
+@media (prefers-reduced-motion:reduce){.sway{animation:none}html{scroll-behavior:auto}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs id="sym">
+    <symbol id="leaf" viewBox="-8 0 16 36"><path d="M0 0C7 9 7 25 0 36C-7 25-7 9 0 0Z" fill="#2f6b37"/><path d="M0 3V33" stroke="#7fae5a" stroke-width="1"/></symbol>
+    <symbol id="bell" viewBox="-11 0 22 28"><path d="M0 0V5" stroke="#b8862b" stroke-width="2"/><path d="M-8 19C-8 10-5 5 0 5S8 10 8 19Z" fill="#e2b34a"/><path d="M-3 9C-5 12-5 15-5 18" stroke="#fff1c4" stroke-width="1.4" fill="none"/><rect x="-10" y="18" width="20" height="3" rx="1.5" fill="#b8862b"/><circle cy="24" r="2.6" fill="#b8862b"/></symbol>
+  </defs>
+</svg>
+
+<p class="draft gut">Draft: the event dates, times and venues below are samples. Replace them in the EVENTS list near the end of this file.</p>
+
+<nav class="nav gut" aria-label="Sections">
+  <a class="mono" href="#top">N &amp; V</a>
+  <ul><li><a href="#invite">Invitation</a></li><li><a href="#celebrations">Celebrations</a></li><li><a href="#rsvp">RSVP</a></li></ul>
+</nav>
+
+<header class="hero gut" id="top">
+  <svg id="toran" aria-hidden="true"></svg>
+  <svg class="strings l" aria-hidden="true"></svg>
+  <svg class="strings r" aria-hidden="true"></svg>
+
+  <div class="arch" id="invite">
+    <svg viewBox="0 0 600 840" aria-hidden="true">
+      <defs>
+        <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4d47c"/><stop offset="1" stop-color="#bf8828"/></linearGradient>
+        <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff9ea"/><stop offset="1" stop-color="#fbe8c3"/></linearGradient>
+      </defs>
+      <circle cx="300" cy="22" r="10" fill="url(#gold)"/>
+      <path d="M300 0L305 14H295Z" fill="#bf8828"/>
+      <path d="M28 840V312C28 196 146 166 228 124C270 103 290 80 300 34C310 80 330 103 372 124C454 166 572 196 572 312V840Z" fill="url(#gold)"/>
+      <path d="M46 832V318C46 210 156 180 236 140C274 121 291 99 300 62C309 99 326 121 364 140C444 180 554 210 554 318V832" fill="none" stroke="#fff3c8" stroke-width="5" stroke-linecap="round" stroke-dasharray="0 13"/>
+      <path d="M64 818V326C64 222 168 194 244 156C280 138 293 118 300 84C307 118 320 138 356 156C432 194 536 222 536 326V818Z" fill="url(#paper)"/>
+      <path d="M78 804V331C78 233 178 206 251 170C284 154 295 136 300 110C305 136 316 154 349 170C422 206 522 233 522 331V804Z" fill="none" stroke="#a8323f" stroke-width="1.4"/>
+      <g transform="translate(300 216)">
+        <path d="M0 0C-20-2-34-10-40-20C-24-20-10-12 0 0Z" fill="#eb93ab"/>
+        <path d="M0 0C20-2 34-10 40-20C24-20 10-12 0 0Z" fill="#eb93ab"/>
+        <path d="M0 0C-14-8-26-22-26-36C-12-32-4-18 0 0Z" fill="#dc5a82"/>
+        <path d="M0 0C14-8 26-22 26-36C12-32 4-18 0 0Z" fill="#dc5a82"/>
+        <path d="M0 0C-8-14-8-30 0-42C8-30 8-14 0 0Z" fill="#c2245c"/>
+        <path d="M-30 3Q0 11 30 3" stroke="#b8862b" stroke-width="2" fill="none"/>
+      </g>
+      <rect x="18" y="826" width="564" height="14" rx="3" fill="#b8862b"/>
+    </svg>
+    <p class="inv" lang="sa">॥ श्री गणेशाय नमः ॥</p>
+    <div class="card">
+      <p class="lead">The Patil family invites you to join us in celebrating</p>
+      <h1 class="names"><span>Naveen</span><span class="weds">weds</span><span>Vaishnavi</span></h1>
+      <p class="parents">Daughter of Mr. Gireesh and Mrs. Smitha Patil</p>
+      <p class="when" id="when">Saturday, 13 February 2027</p>
+    </div>
+  </div>
+
+  <p class="until" id="until">Counting down to the wedding</p>
+  <div class="count" id="count">
+    <div><b id="cd">–</b><span>days</span></div>
+    <div><b id="ch">–</b><span>hours</span></div>
+    <div><b id="cm">–</b><span>minutes</span></div>
+  </div>
+</header>
+<div class="scallop" aria-hidden="true"></div>
+
+<section class="cele gut" id="celebrations">
+  <div class="wrap">
+    <div class="cele-head">
+      <h2>The celebrations</h2>
+      <p>We would love to have you with us for every ritual, from the haldi to the reception dinner.</p>
+    </div>
+    <div id="days"></div>
+  </div>
+</section>
+
+<section class="rsvp gut" id="rsvp">
+  <div class="wrap rsvp-in">
+    <div>
+      <h2>Will you join us?</h2>
+      <p>Kindly confirm your presence with the Patil family, and save the date so you don't miss the muhurtam.</p>
+      <div class="btns">
+        <a class="btn" id="wa" hidden>RSVP on WhatsApp</a>
+        <a class="btn alt" id="cal" href="#celebrations">Add the wedding to Google Calendar</a>
+      </div>
+    </div>
+    <div class="bless">
+      <p>With love and blessings,</p>
+      <strong>Mr. Gireesh and Mrs. Smitha Patil</strong>
+      <p>and the entire Patil family</p>
+    </div>
+  </div>
+</section>
+
+<footer class="gut">
+  <div class="wrap foot">
+    <b>Naveen &amp; Vaishnavi</b>
+    <span id="footdate">February 2027</span>
+    <a href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script>
+{
+/* ---- Edit the details here ---------------------------------------------
+   date: YYYY-MM-DD   time: like "11:45 AM"   icon: haldi, dhol, kalash or diya
+   map: paste a Google Maps link for the venue to show an "Open in Maps" link
+   main: true marks the event used for the countdown and the calendar button */
+const EVENTS = [
+  {name:"Haldi", date:"2027-02-12", time:"9:00 AM", venue:"Patil residence", address:"", map:"", dress:"Shades of yellow", icon:"haldi", note:"The turmeric blessing for the bride, with family and close friends."},
+  {name:"Mehendi & Sangeet", date:"2027-02-12", time:"6:30 PM", venue:"The garden lawns", address:"", map:"", dress:"Bright and festive", icon:"dhol", note:"Henna, music and dancing with both families, followed by dinner."},
+  {name:"Wedding", date:"2027-02-13", time:"11:45 AM", venue:"The wedding hall", address:"", map:"", dress:"Traditional wear", icon:"kalash", note:"The muhurtam and pheras, followed by lunch.", main:true},
+  {name:"Reception", date:"2027-02-13", time:"7:30 PM", venue:"The banquet hall", address:"", map:"", dress:"Evening formal", icon:"diya", note:"An evening to meet and bless the newlyweds over dinner."}
+];
+/* WhatsApp number for RSVPs, with country code and digits only (e.g. "91" followed by the number).
+   Leave empty to hide the RSVP button. */
+const RSVP_PHONE = "";
+/* ------------------------------------------------------------------------ */
+
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+const parse = d => { const [y,m,dd] = d.split("-").map(Number); return new Date(y, m-1, dd); };
+const longDate = d => `${DAYS[d.getDay()]}, ${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`;
+const at = (d, t) => { const x = parse(d), m = /(\d{1,2}):(\d{2})\s*(AM|PM)/i.exec(t || ""); if (m) x.setHours((+m[1] % 12) + (/pm/i.test(m[3]) ? 12 : 0), +m[2]); return x; };
+document.documentElement.lang = "en";
+
+/* marigold flowers, drawn once and stamped everywhere */
+const flower = (id, petal, base, inner, core) => {
+  const p = [...Array(10)].map((_, i) => { const a = i * Math.PI / 5; return `<circle cx="${(6.6*Math.cos(a)).toFixed(2)}" cy="${(6.6*Math.sin(a)).toFixed(2)}" r="4.4"/>`; }).join("");
+  const q = [...Array(6)].map((_, i) => { const a = i * Math.PI / 3 + .3; return `<circle cx="${(3.2*Math.cos(a)).toFixed(2)}" cy="${(3.2*Math.sin(a)).toFixed(2)}" r="2.4"/>`; }).join("");
+  return `<symbol id="${id}" viewBox="-12 -12 24 24"><g fill="${petal}">${p}</g><circle r="6" fill="${base}"/><g fill="${inner}">${q}</g><circle r="2" fill="${core}"/></symbol>`;
+};
+$("#sym").insertAdjacentHTML("beforeend", flower("mg", "#f29a0b", "#df7600", "#f7b73a", "#9c4600") + flower("mgy", "#f7c62a", "#e7a50e", "#ffdc63", "#b07400"));
+
+const hero = $(".hero"), toran = $("#toran"), sides = [...document.querySelectorAll(".strings")];
+function drawToran() {
+  const W = toran.clientWidth, H = toran.clientHeight; if (!W) return;
+  let n = Math.max(3, Math.round(W / 170)); if (n % 2 === 0) n++;
+  const seg = W / n, sag = H * .36, f = Math.max(15, Math.min(20, H * .17));
+  let s = `<path d="M0 5H${W}" stroke="#c99a3c" stroke-width="3"/>`;
+  for (let k = 0; k < n; k++) {
+    const m = Math.max(5, Math.round(seg / (f * .8)));
+    for (let i = 0; i <= m; i++) { const t = i / m, x = k * seg + t * seg, y = 8 + sag * Math.sin(Math.PI * t);
+      s += `<use href="#${i % 2 ? "mgy" : "mg"}" x="${(x - f/2).toFixed(1)}" y="${(y - f/2).toFixed(1)}" width="${f}" height="${f}"/>`; }
+  }
+  for (let k = 0; k <= n; k++) {
+    const x = k * seg;
+    [-30, 0, 30].forEach(a => { s += `<use href="#leaf" x="-8" y="0" width="16" height="${(H * .34).toFixed(1)}" transform="translate(${x.toFixed(1)} 6) rotate(${a})"/>`; });
+    for (let j = 1; j <= 3; j++) s += `<use href="#${j % 2 ? "mg" : "mgy"}" x="${(x - f*.45).toFixed(1)}" y="${(6 + j*f*.85 - f*.45).toFixed(1)}" width="${(f*.9).toFixed(1)}" height="${(f*.9).toFixed(1)}"/>`;
+    s += `<use href="#bell" x="${(x - 9).toFixed(1)}" y="${(6 + 3*f*.85 + f*.45).toFixed(1)}" width="18" height="23"/>`;
+  }
+  toran.innerHTML = s;
+}
+function drawStrings() {
+  sides.forEach((svg, side) => {
+    const H = svg.clientHeight; if (!svg.clientWidth) return;
+    const lens = side ? [.5, .74, .42] : [.42, .74, .5], f = 18;
+    svg.innerHTML = [20, 65, 110].map((x, i) => {
+      const L = H * lens[i]; let g = `<line x1="${x}" y1="0" x2="${x}" y2="${L.toFixed(1)}" stroke="#c99a3c" stroke-width="1.5"/>`;
+      for (let y = f * 2.2, j = 0; y < L; y += f * .9, j++) g += `<use href="#${j % 2 ? "mgy" : "mg"}" x="${x - f/2}" y="${(y - f/2).toFixed(1)}" width="${f}" height="${f}"/>`;
+      g += `<use href="#bell" x="${x - 11}" y="${L.toFixed(1)}" width="22" height="28"/>`;
+      return `<g class="sway" style="animation-duration:${(4 + i * 1.3).toFixed(1)}s;animation-delay:-${(i * 1.7).toFixed(1)}s">${g}</g>`;
+    }).join("");
+  });
+}
+const heroObserver = new ResizeObserver(() => { drawToran(); drawStrings(); });
+heroObserver.observe(hero);
+
+/* the schedule */
+const ICONS = {
+  haldi: `<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M30 25C35 13 45 9 51 11C47 20 39 25 30 25Z" fill="#2f6b37"/><path d="M33 23L47 13" stroke="#7fae5a" stroke-width="1.2"/><ellipse cx="28" cy="30" rx="21" ry="6" fill="#f4c21b"/><path d="M7 30C9 44 47 44 49 30C44 35 12 35 7 30Z" fill="#b5651d"/><path d="M20 43H36L34 48H22Z" fill="#8a4a12"/></svg>`,
+  dhol: `<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M8 13Q28 3 48 13" fill="none" stroke="#b8862b" stroke-width="2"/><path d="M12 18C20 14 36 14 44 18V38C36 42 20 42 12 38Z" fill="#c2245c"/><path d="M15 19L22 37L29 19L36 37L42 20" fill="none" stroke="#fff3c8" stroke-width="1.6"/><ellipse cx="12" cy="28" rx="5" ry="10" fill="#f3d27a" stroke="#b8862b" stroke-width="1.5"/><ellipse cx="44" cy="28" rx="5" ry="10" fill="#f3d27a" stroke="#b8862b" stroke-width="1.5"/></svg>`,
+  kalash: `<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 19C20 15 14 9 12 3C20 6 25 12 28 19Z" fill="#2f6b37"/><path d="M28 19C36 15 42 9 44 3C36 6 31 12 28 19Z" fill="#2f6b37"/><path d="M28 18C25 11 26 5 28 1C30 5 31 11 28 18Z" fill="#3f8448"/><circle cx="28" cy="17" r="6" fill="#8a4a12"/><path d="M21 22H35L33 26H23Z" fill="#bf8828"/><path d="M23 26C12 28 10 46 20 51H36C46 46 44 28 33 26Z" fill="#e2b34a"/><path d="M13 37H43" stroke="#c2245c" stroke-width="3"/></svg>`,
+  diya: `<svg viewBox="0 0 56 56" aria-hidden="true"><path d="M28 9C34 17 34 25 28 31C22 25 22 17 28 9Z" fill="#f29a0b"/><path d="M28 18C31 22 31 26 28 29C25 26 25 22 28 18Z" fill="#ffd95a"/><path d="M6 32C14 46 42 46 50 32C42 36 14 36 6 32Z" fill="#c25e12"/><path d="M6 32C14 36 42 36 50 32" fill="none" stroke="#8a4a12" stroke-width="1.5"/><path d="M22 43H34L36 49H20Z" fill="#8a4a12"/></svg>`
+};
+const evRow = e => `<article class="ev">
+  <div class="time">${esc(e.time)}</div>
+  <div class="icon">${ICONS[e.icon] || ""}</div>
+  <div class="txt"><h3>${esc(e.name)}</h3><p>${esc(e.note)}</p>
+    <p class="meta">${esc(e.venue)}${e.address ? ", " + esc(e.address) : ""}<br>Dress: ${esc(e.dress)}</p>
+    ${e.map ? `<a class="map" href="${esc(e.map)}">Open in Maps</a>` : ""}</div>
+</article>`;
+const byDay = {};
+EVENTS.forEach(e => (byDay[e.date] = byDay[e.date] || []).push(e));
+$("#days").innerHTML = Object.keys(byDay).sort().map(d => {
+  const dt = parse(d), evs = byDay[d].slice().sort((a, b) => at(a.date, a.time) - at(b.date, b.time));
+  return `<div class="day"><div class="dhead"><div class="dnum">${dt.getDate()}</div><div class="dmeta"><b>${DAYS[dt.getDay()]}</b><br>${MONTHS[dt.getMonth()]} ${dt.getFullYear()}</div></div><div>${evs.map(evRow).join("")}</div></div>`;
+}).join("");
+
+/* the wedding itself: hero date, countdown, calendar and RSVP links */
+const main = EVENTS.find(e => e.main) || EVENTS[0];
+const target = at(main.date, main.time);
+$("#when").textContent = longDate(target);
+$("#footdate").textContent = `${MONTHS[target.getMonth()]} ${target.getFullYear()}`;
+function tick() {
+  const ms = target - new Date();
+  if (ms <= 0) { $("#count").hidden = true; $("#until").textContent = `Married on ${longDate(target)}`; return; }
+  $("#cd").textContent = Math.floor(ms / 864e5);
+  $("#ch").textContent = Math.floor(ms / 36e5) % 24;
+  $("#cm").textContent = Math.floor(ms / 6e4) % 60;
+}
+tick();
+const countdownTimer = setInterval(tick, 30000);
+
+const pad = n => String(n).padStart(2, "0");
+const stamp = d => `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+const end = new Date(target.getTime() + 3 * 36e5);
+$("#cal").href = "https://calendar.google.com/calendar/render?action=TEMPLATE"
+  + "&text=" + encodeURIComponent("Wedding of Naveen and Vaishnavi")
+  + "&dates=" + stamp(target) + "/" + stamp(end) + "&ctz=Asia/Kolkata"
+  + "&location=" + encodeURIComponent(main.venue + (main.address ? ", " + main.address : ""));
+if (RSVP_PHONE) {
+  const wa = $("#wa");
+  wa.href = `https://wa.me/${RSVP_PHONE.replace(/\D/g, "")}?text=` + encodeURIComponent("Namaste! We would love to attend Naveen and Vaishnavi's wedding. Number of guests: ");
+  wa.hidden = false;
+}
+}
+</script>
